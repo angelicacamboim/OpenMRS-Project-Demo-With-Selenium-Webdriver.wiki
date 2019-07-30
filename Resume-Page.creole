@@ -8,19 +8,20 @@ Getting started with the OpenMRS demo
 
 The database underneath the demo webapp is automatically reset periodically, so feel free to make any changes that you want – just don’t assume any of your modifications will last.
 
-Find Patient Record
+**Find Patient Record**
 
 The first search box on the screen will let you find and select a patient in the system.  After searching for a patient, you can click on his or her row to look at the patient’s dashboard; it contains detailed patient information, including looking at records of clinical visits, demographic information, graphs and medical forms. Some example patient names that you can search for are:
 
 John
 Smith
 Mary
+
 To fill out a vitals encounter form on a patient, click on the “Start Visit” action on the right to start a new visit, then click the “Capture Vitals” action on the right.”
 
-Register a patient
+**Register a patient**
 
 This application will allow you to create a new patient in the system.  The form is designed to support keyboard navigation as easily as using the mouse.  If you start defining a new patient similar to an existing patient, you will see an alert notifying you that a similar patient already exists in the system.
 
-Capture Vitals
+**Capture Vitals**
 
 This application serves as an example of how a simple app can be created to repeatedly serve the same form to a user.  In this example, a clerk at the front of the clinic is capturing vitals for patients.  He selects a patient with an active visit, captures vitals, and returns to the prompt to find the next patient.
