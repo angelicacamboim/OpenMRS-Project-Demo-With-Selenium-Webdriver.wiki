@@ -1,5 +1,3 @@
-Welcome to the demo.openmrs.org.selenium.testing wiki!
-
 Link: https://openmrs.org/demo/
 
 **Resume**
