@@ -12,9 +12,9 @@ The database underneath the demo webapp is automatically reset periodically, so 
 
 The first search box on the screen will let you find and select a patient in the system.  After searching for a patient, you can click on his or her row to look at the patient’s dashboard; it contains detailed patient information, including looking at records of clinical visits, demographic information, graphs and medical forms. Some example patient names that you can search for are:
 
-John
-Smith
-Mary
+* John
+* Smith
+* Mary
 
 To fill out a vitals encounter form on a patient, click on the “Start Visit” action on the right to start a new visit, then click the “Capture Vitals” action on the right.”
 
